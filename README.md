@@ -38,9 +38,9 @@ Here is a glimpse of the Maza TV application:
 
 ## 🛠️ Tech Stack
 *(Note: Update these based on your actual development stack)*
-*   **Frontend:** [e.g., Flutter / Android (Kotlin/Java) / React Native]
-*   **Backend/API:** [e.g., Custom API / Firebase / Third-party streaming links]
-*   **Streaming Protocol:** [e.g., HLS / M3U8]
+*   **Frontend:** Android , Jetpack Compose
+*   **Backend/API:** Firebase
+*   **Streaming Protocol:** HLS,MPD,M3U8
 
 ## 🚀 How to Install & Run
 1. Download the APK file from the [Releases](#) section or get it from the Play Store.
