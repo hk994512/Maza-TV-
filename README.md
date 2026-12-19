@@ -1,7 +1,7 @@
 # 📺 Maza TV — Live Streaming App
 
 <p align="center">
-  <img src="./maza tv poster.png"
+  <img src="maza tv poster.png"
        width="100%"
        alt="Maza TV Promotional Poster">
 </p>
