@@ -34,6 +34,9 @@ Here is a glimpse of the Maza TV application:
       <i>Extensive list of live sports channels with All, Cricket, and Mix filter buttons.</i>
     </td>
   </tr>
+  <p align="center">
+  <img src="maza tv poster.png" width="100%" alt="Maza TV App Poster"/>
+</p>
 </table>
 
 ## 🛠️ Tech Stack
