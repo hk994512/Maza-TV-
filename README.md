@@ -1,6 +1,6 @@
 # 📺 Maza TV — Live Streaming App
 
-<img src="maz%20tv%20poster.png"
+<img src="maza%20tv%20poster.png"
      width="100%"
      alt="Maza TV Promotional Poster">
 
